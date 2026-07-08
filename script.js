@@ -105,6 +105,7 @@ document.querySelectorAll(".impact-card, .project-card").forEach((card) => {
 
 const navLinks = [...document.querySelectorAll("nav a")];
 const navTargets = navLinks
+  .filter((link) => link.getAttribute("href")?.startsWith("#"))
   .map((link) => document.querySelector(link.getAttribute("href")))
   .filter(Boolean);
 
